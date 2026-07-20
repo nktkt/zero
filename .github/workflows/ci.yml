@@ -10,7 +10,7 @@ permissions:
   contents: read
 
 # Opt into Node 24 for JS-based actions. actions/checkout@v6 and
-# actions/setup-node@v6 already target Node 24 natively; this env var
+# actions/setup-node@v7 already target Node 24 natively; this env var
 # also covers mlugg/setup-zig (still on node20 upstream) and any other
 # third-party action that hasn't bumped yet.
 env:
@@ -23,7 +23,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
 
-      - uses: actions/setup-node@v6
+      - uses: actions/setup-node@v7
         with:
           node-version: 24
 
@@ -54,7 +54,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
 
-      - uses: actions/setup-node@v6
+      - uses: actions/setup-node@v7
         with:
           node-version: 24
 
